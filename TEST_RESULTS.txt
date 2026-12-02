@@ -1,0 +1,33 @@
+test_all_play_and_record_controls_are_visible (test_gui.GuiTests.test_all_play_and_record_controls_are_visible) ... ok
+test_all_six_required_record_and_replay_demonstrations (test_gui.GuiTests.test_all_six_required_record_and_replay_demonstrations) ... ok
+test_cancelled_dialogs_preserve_state (test_gui.GuiTests.test_cancelled_dialogs_preserve_state) ... ok
+test_invalid_recording_does_not_replace_current_game (test_gui.GuiTests.test_invalid_recording_does_not_replace_current_game) ... ok
+test_manual_mouse_jump_and_illegal_feedback (test_gui.GuiTests.test_manual_mouse_jump_and_illegal_feedback) ... ok
+test_new_game_cancels_timer_and_recording (test_gui.GuiTests.test_new_game_cancels_timer_and_recording) ... ok
+test_all_board_types_and_sizes_start_with_empty_center (test_manual_game.ManualGameTests.test_all_board_types_and_sizes_start_with_empty_center) ... ok
+test_illegal_jump_leaves_peg_state_unchanged (test_manual_game.ManualGameTests.test_illegal_jump_leaves_peg_state_unchanged) ... ok
+test_jump_directions_depend_on_board_type (test_manual_game.ManualGameTests.test_jump_directions_depend_on_board_type) ... ok
+test_new_model_does_not_inherit_move_history (test_manual_game.ManualGameTests.test_new_model_does_not_inherit_move_history) ... ok
+test_rating_appears_after_final_manual_jump (test_manual_game.ManualGameTests.test_rating_appears_after_final_manual_jump) ... ok
+test_terminal_ratings_for_two_or_more_pegs (test_manual_game.ManualGameTests.test_terminal_ratings_for_two_or_more_pegs) ... ok
+test_undo_final_jump_reopens_play (test_manual_game.ManualGameTests.test_undo_final_jump_reopens_play) ... ok
+test_unsupported_board_configuration_is_rejected (test_manual_game.ManualGameTests.test_unsupported_board_configuration_is_rejected) ... ok
+test_complete_automated_games_round_trip_on_all_nine_boards (test_recording.RecordingTests.test_complete_automated_games_round_trip_on_all_nine_boards) ... ok
+test_complete_manual_game_records_and_replays_without_randomize (test_recording.RecordingTests.test_complete_manual_game_records_and_replays_without_randomize) ... ok
+test_complete_manual_game_with_randomize_records_exact_states (test_recording.RecordingTests.test_complete_manual_game_with_randomize_records_exact_states) ... ok
+test_empty_and_partial_recordings_load (test_recording.RecordingTests.test_empty_and_partial_recordings_load) ... ok
+test_failed_write_keeps_previous_file_and_can_be_retried (test_recording.RecordingTests.test_failed_write_keeps_previous_file_and_can_be_retried) ... ok
+test_illegal_move_is_not_recorded (test_recording.RecordingTests.test_illegal_move_is_not_recorded) ... ok
+test_invalid_randomized_snapshot_is_rejected (test_recording.RecordingTests.test_invalid_randomized_snapshot_is_rejected) ... ok
+test_late_recording_includes_actions_since_new_game (test_recording.RecordingTests.test_late_recording_includes_actions_since_new_game) ... ok
+test_malformed_and_inconsistent_files_are_rejected (test_recording.RecordingTests.test_malformed_and_inconsistent_files_are_rejected) ... ok
+test_randomize_preserves_count_and_can_be_undone (test_recording.RecordingTests.test_randomize_preserves_count_and_can_be_undone) ... ok
+test_stop_recording_leaves_existing_file_unchanged (test_recording.RecordingTests.test_stop_recording_leaves_existing_file_unchanged) ... ok
+test_undo_and_randomization_both_replay_in_order (test_recording.RecordingTests.test_undo_and_randomization_both_replay_in_order) ... ok
+test_english_board_starts_with_empty_center (test_solitaire.SolitaireTests.test_english_board_starts_with_empty_center) ... ok
+test_valid_jump_removes_the_jumped_peg (test_solitaire.SolitaireTests.test_valid_jump_removes_the_jumped_peg) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.853s
+
+OK
